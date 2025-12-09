@@ -1,0 +1,17 @@
+### GET DEVELOPERS
+GET http://localhost:3000/developers
+### GET DEVELOPER
+GET http://localhost:3000/developers/1
+### POST DEVELOPER
+POST  http://localhost:3000/developers
+Content-Type: application/json
+
+{ 
+    "name": "jhon doe",
+    "email": "jhon.do1e@gmail.com",
+    "dateOfBirth": "2000-01-01"
+}
+### PUT DEVELOPER
+PATCH http://localhost:3000/developers/1
+### DELETE DEVELOPER
+DELETE http://localhost:3000/developers/1
